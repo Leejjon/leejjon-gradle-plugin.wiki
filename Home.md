@@ -1,5 +1,5 @@
 # How to build the project:
-* Run `gradle build install`
+* Run `gradle build install`. This will add the plugin to your local maven repo and allow it to be used in any project on your computer.
 
 # How to add the plugin to a project:
 * Create a new Android project.
