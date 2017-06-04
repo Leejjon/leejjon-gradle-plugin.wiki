@@ -9,5 +9,5 @@
 ```groovy
 leejjonSetting {
     message = "Hi from an extension"
-`}
+}
 ```
