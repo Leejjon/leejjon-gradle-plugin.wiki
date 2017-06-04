@@ -6,6 +6,8 @@
 * In the root build.gradle add `mavenLocal()` to the repositories element and add `classpath 'net.leejjon.gradle:leejjon-gradle-plugin:1.0.0-SNAPSHOT'`
 * In the build.gradle of the app module add `apply plugin: 'net.leejjon.gradle.plugin'` to the top (under `apply plugin: 'com.android.application'`).
 * Under the apply plugin definitions, add:
-`leejjonSetting {`
-    `message = "Hi from an extension"`
-`}`
+```groovy
+leejjonSetting {
+    message = "Hi from an extension"
+`}
+```
